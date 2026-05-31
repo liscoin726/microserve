@@ -1,0 +1,9 @@
+{
+  "name": "microserve",
+  "version": "1.0.0",
+  "description": "Minimal web framework for building HTTP services",
+  "main": "src/index.js",
+  "keywords": ["web", "framework", "http", "server", "micro"],
+  "author": "liscoin726",
+  "license": "ISC"
+}
